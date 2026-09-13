@@ -5,17 +5,17 @@ METU, Ankara · yildirimderyahazal@gmail.com
 
 ---
 
-I'm a materials chemistry student with a growing interest in the intersection of electrochemistry and machine learning. My current work explores whether self-driving Lab frameworks can make electrochromic energy storage research faster and more systematic.
+I'm a chemistry graduate student interested in functional polymers, electrochemistry, and data-driven materials research.
 
-Previously worked on quantum dot photovoltaics and conducting polymers at METU and had the opportunity to contribute to automated electrodeposition workflows at BAM Berlin.
+My current projects explore machine learning for materials design, chemical data extraction from literature, and molecular modeling. I'm particularly interested in organic materials for energy, electronics, and sensing, and in connecting computational predictions with experimental validation.
 
 ---
 
-**What I'm working with:**  
-Python · Bayesian Optimization · Active Learning · CV/EIS · UV-Vis/FTIR · COMSOL · Git
+**Working with:**  
+Python · Machine Learning · Molecular Modeling · CV/EIS · Spectroscopy · COMSOL · Git
 
-**What I'm building toward:**  
-Closed-loop experimental platforms where data and chemistry speak the same language.
+**Building toward:**  
+Reproducible research workflows that connect chemical data, predictive models, and automated experiments.
 
 ---
 
