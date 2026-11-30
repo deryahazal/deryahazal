@@ -12,7 +12,7 @@ My current projects explore machine learning for materials design, chemical data
 ---
 
 **Working with:**  
-Python · Machine Learning · Molecular Modeling · CV/EIS · Spectroscopy · COMSOL · Git
+Python · Machine Learning · Molecular Modeling · Spectroscopy 
 
 **Building toward:**  
 Reproducible research workflows that connect chemical data, predictive models, and automated experiments.
