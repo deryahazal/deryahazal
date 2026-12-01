@@ -1,7 +1,8 @@
 # Derya Hazal Yıldırım
 
-M.Sc. Candidate in Chemistry · Double Major in Chemical Engineering  
-METU, Ankara · yildirimderyahazal@gmail.com
+M.Sc. Candidate in Chemistry, METU  
+B.Sc. in Chemistry with a Double Major in Chemical Engineering, METU  
+Ankara · yildirimderyahazal@gmail.com
 
 ---
 
