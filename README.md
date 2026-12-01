@@ -10,9 +10,9 @@ One question runs through both my lab and computational work: can a reported num
 traced back to the measurement or calculation behind it, and how much would it change
 under a different, equally reasonable choice?
 
-The tools below grew out of that question. I began them in summer 2026 alongside my
-M.Sc. research, then prepared the public versions and released them in late November 2026.
-Each one has tests, a changelog and a Zenodo DOI.
+The tools below grew out of that question. I developed them intermittently over the past
+two years alongside my studies and research, and have since released them as versioned,
+citable packages, each with tests, a changelog and a Zenodo DOI.
 
 ## Research software
 
