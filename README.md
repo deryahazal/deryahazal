@@ -30,7 +30,7 @@ Organic materials for energy, electronics and sensing · electrochromism and
 spectroelectrochemistry · conformer ensembles and computational protocols ·
 reproducible data workflows, and machine learning for materials built on them.
 
-**Working with:** Python · ORCA · CREST/xtb · RDKit · UV-Vis spectroscopy · Electrochemistry
+**Working with:** Python · ORCA · CREST/xtb · RDKit · Spectroscopy · Electrochemistry
 
 ---
 
