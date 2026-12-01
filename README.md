@@ -5,17 +5,31 @@ METU, Ankara · yildirimderyahazal@gmail.com
 
 ---
 
-I'm a chemistry graduate student interested in functional polymers, electrochemistry, and data-driven materials research.
+I'm a chemistry graduate student working on functional polymers and electrochemistry.
+One question runs through both my lab and computational work: can a reported number be
+traced back to the measurement or calculation behind it, and how much would it change
+under a different, equally reasonable choice?
 
-My current projects explore machine learning for materials design, chemical data extraction from literature, and molecular modeling. I'm particularly interested in organic materials for energy, electronics, and sensing, and in connecting computational predictions with experimental validation.
+The tools below grew out of that question. I began them in summer 2026 alongside my
+M.Sc. research, then prepared the public versions and released them in late November 2026.
+Each one has tests, a changelog and a Zenodo DOI.
 
----
+## Research software
 
-**Working with:**  
-Python · Machine Learning · Molecular Modeling · Spectroscopy 
+| Project | Question it answers | How it is checked |
+|---|---|---|
+| [ConformerLens](https://github.com/deryahazal/ConformerLens) | How wrong is a property taken from a single conformer, and which molecules need a full ensemble? | Reanalysis of 611 molecules from a public benchmark; a pre-registered prospective test is in preparation |
+| [CalcReview](https://github.com/deryahazal/CalcReview) | Were the ORCA calculations behind an energy table run with comparable protocols? | Hand-read golden cases and a real ORCA 6.1.1 conformer series |
+| [ColorLab](https://github.com/deryahazal/ColorLab) | What colour does an electrochromic film show in each state, and does it return along the same path? | Published CIEDE2000 test pairs and the CIE reference tables |
+| [LabCSV](https://github.com/deryahazal/labcsv) | Did a unit, decimal mark or column change in an instrument export slip through unnoticed? | Row-by-row cross-check against an independent Gamry reader |
 
-**Building toward:**  
-Reproducible research workflows that connect chemical data, predictive models, and automated experiments.
+## Interests
+
+Organic materials for energy, electronics and sensing · electrochromism and
+spectroelectrochemistry · conformer ensembles and computational protocols ·
+reproducible data workflows, and machine learning for materials built on them.
+
+**Working with:** Python · ORCA · CREST/xtb · RDKit · UV-Vis spectroscopy · Electrochemistry
 
 ---
 
