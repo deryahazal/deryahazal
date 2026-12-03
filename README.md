@@ -6,23 +6,33 @@ Ankara · yildirimderyahazal@gmail.com
 
 ---
 
-I'm a chemistry graduate student working on functional polymers and electrochemistry.
-One question runs through both my lab and computational work: can a reported number be
-traced back to the measurement or calculation behind it, and how much would it change
-under a different, equally reasonable choice?
-
-The tools below grew out of that question. I developed them intermittently over the past
-two years alongside my studies and research, and have since released them as versioned,
-citable packages, each with tests, a changelog and a Zenodo DOI.
+I'm a chemistry graduate student working on functional polymers and electrochemistry,
+in the lab and on the computer. The question I keep returning to: how much does a
+reported number depend on choices that are rarely stated, such as which single
+structure stands in for a flexible molecule, or which protocol produced an energy?
 
 ## Research software
 
-| Project | Question it answers | How it is checked |
-|---|---|---|
-| [ConformerLens](https://github.com/deryahazal/ConformerLens) | How wrong is a property taken from a single conformer, and which molecules need a full ensemble? | Reanalysis of 611 molecules from a public benchmark; a pre-registered prospective test is in preparation |
-| [CalcReview](https://github.com/deryahazal/CalcReview) | Were the ORCA calculations behind an energy table run with comparable protocols? | Hand-read golden cases and a real ORCA 6.1.1 conformer series |
-| [ColorLab](https://github.com/deryahazal/ColorLab) | What colour does an electrochromic film show in each state, and does it return along the same path? | Published CIEDE2000 test pairs and the CIE reference tables |
-| [LabCSV](https://github.com/deryahazal/labcsv) | Did a unit, decimal mark or column change in an instrument export slip through unnoticed? | Row-by-row cross-check against an independent Gamry reader |
+**[ConformerLens](https://github.com/deryahazal/ConformerLens)**: does a property
+taken from one conformer represent the molecule? In a reanalysis of 611 molecules
+from a public benchmark, the lowest-energy conformer alone is off by more than 0.5 D
+for 1 molecule in 9, even with coupled-cluster energies; Boltzmann averaging with DFT
+energies cuts this about fivefold, and a cheap GFN2 screen flags the molecules at risk
+(AUC 0.88). These results are preliminary; a pre-registered test on new molecules is
+in preparation.
+
+- **[CalcReview](https://github.com/deryahazal/CalcReview)**: checks whether the ORCA
+  calculations behind an energy table used comparable protocols, with every value
+  traced to its source line.
+- **[ColorLab](https://github.com/deryahazal/ColorLab)**: turns spectroelectrochemical
+  UV-Vis data into colour coordinates and colour-change paths for electrochromic films.
+- **[LabCSV](https://github.com/deryahazal/labcsv)**: catches unit, decimal and column
+  changes in instrument exports before analysis.
+
+These started as scripts I wrote for my own research. In November 2026 I rebuilt them
+as tested, versioned packages, each with a Zenodo DOI, so each repository's history
+starts there. I designed the questions and the validation; LLM coding assistants
+helped write the code, which I reviewed and tested myself.
 
 ## Interests
 
